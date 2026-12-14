@@ -1,0 +1,17 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://d2gv1ub1rq441"]
+
+[ext_resource type="AudioStream" uid="uid://c0cnbmk6jrpm4" path="res://assets/sounds/damage/break_01.ogg" id="1_t86dr"]
+[ext_resource type="AudioStream" uid="uid://gql805wts8gj" path="res://assets/sounds/damage/break_02.ogg" id="2_4aitu"]
+[ext_resource type="AudioStream" uid="uid://blo8lgefc605y" path="res://assets/sounds/damage/break_03.ogg" id="3_o6d48"]
+[ext_resource type="AudioStream" uid="uid://c8u8si1uarpt2" path="res://assets/sounds/damage/break_04.ogg" id="4_75gxh"]
+[ext_resource type="AudioStream" uid="uid://scuxmjeoi3qo" path="res://assets/sounds/damage/break_05.ogg" id="5_goo3c"]
+[ext_resource type="AudioStream" uid="uid://bdk5x4n2is2uw" path="res://assets/sounds/damage/break_06.ogg" id="6_4n3wl"]
+
+[resource]
+streams_count = 6
+stream_0/stream = ExtResource("1_t86dr")
+stream_1/stream = ExtResource("2_4aitu")
+stream_2/stream = ExtResource("3_o6d48")
+stream_3/stream = ExtResource("4_75gxh")
+stream_4/stream = ExtResource("5_goo3c")
+stream_5/stream = ExtResource("6_4n3wl")

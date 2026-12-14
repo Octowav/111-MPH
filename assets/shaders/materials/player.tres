@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://6us0mddflxhy"]
+
+[ext_resource type="Shader" uid="uid://d0arquwyb8urw" path="res://assets/shaders/multiPaletteSwap.gdshader" id="1_pmh0n"]
+[ext_resource type="Texture2D" uid="uid://b327pd3rnhmk6" path="res://assets/shaders/textures/palettes/car_base_palette.png" id="2_bnwh5"]
+[ext_resource type="Texture2D" uid="uid://duh2g20hvoi02" path="res://assets/shaders/textures/palettes/car_palettes.png" id="3_h6wps"]
+
+[resource]
+shader = ExtResource("1_pmh0n")
+shader_parameter/original_colors = ExtResource("2_bnwh5")
+shader_parameter/palette = ExtResource("3_h6wps")
+shader_parameter/palette_count = 1
+shader_parameter/color_count = 4
+shader_parameter/palette_options = 14
+shader_parameter/selected_palettes = [8]

@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://bcukm67tkn7lw"]
+
+[ext_resource type="Texture2D" uid="uid://drytrg7gpwr7v" path="res://assets/textures/vfx/explosion.png" id="1_wf7gt"]
+[ext_resource type="Script" uid="uid://coojruq8831eo" path="res://assets/classes/utility/animated_vfx.gd" id="2_d3o0g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qr2q5"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(0, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sh3kf"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(72, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ms2t"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(144, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhvjf"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(216, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xjx7"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(288, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8025"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(360, 0, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42aem"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(0, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pktks"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(72, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2m6am"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(144, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14vvr"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(216, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qq44n"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(288, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p1rp3"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(360, 101, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pemc5"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(0, 202, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wilfa"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(72, 202, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4t84g"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(144, 202, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6bqg5"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(216, 202, 72, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50osu"]
+atlas = ExtResource("1_wf7gt")
+region = Rect2(288, 202, 72, 101)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kci86"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qr2q5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sh3kf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ms2t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yhvjf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xjx7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8025")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42aem")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pktks")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2m6am")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14vvr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qq44n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p1rp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pemc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wilfa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4t84g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6bqg5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_50osu")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="explosion" type="AnimatedSprite2D" unique_id=17344547]
+z_index = 100
+sprite_frames = SubResource("SpriteFrames_kci86")
+autoplay = "default"
+frame = 16
+frame_progress = 1.0
+offset = Vector2(0, -5.5)
+script = ExtResource("2_d3o0g")
+metadata/_custom_type_script = "uid://coojruq8831eo"

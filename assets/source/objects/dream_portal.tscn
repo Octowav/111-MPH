@@ -1,0 +1,371 @@
+[gd_scene format=3 uid="uid://c5jh4rjudiet4"]
+
+[ext_resource type="Script" uid="uid://dkwdhe2jfm7si" path="res://assets/classes/utility/spinner_2d.gd" id="1_0ym82"]
+[ext_resource type="Script" uid="uid://dii5pvx7j8djk" path="res://assets/source/objects/dream_portal.gd" id="1_vgk0f"]
+[ext_resource type="Texture2D" uid="uid://c5yhqady22h38" path="res://assets/textures/objects/dream_portal/portal.png" id="2_sdvyw"]
+[ext_resource type="Texture2D" uid="uid://dukgmmvne4xo5" path="res://assets/textures/backgrounds/dream/star_big.png" id="3_sdvyw"]
+[ext_resource type="Texture2D" uid="uid://ph1cq8pp3qdj" path="res://assets/textures/objects/dream_portal/portal_particle_01.png" id="4_2t3ho"]
+[ext_resource type="Texture2D" uid="uid://bv7gq6xn3yblt" path="res://assets/textures/objects/dream_portal/portal_particle_02.png" id="5_7mrqc"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_2t3ho"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_7mrqc"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.49803922)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_vgk0f"]
+gradient = SubResource("Gradient_7mrqc")
+
+[sub_resource type="Gradient" id="Gradient_n77cu"]
+offsets = PackedFloat32Array(0, 0.49333334, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_7e81b"]
+gradient = SubResource("Gradient_n77cu")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0ym82"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(128, 128, 1)
+spread = 180.0
+initial_velocity_min = 5.0
+initial_velocity_max = 50.0
+angular_velocity_min = 19.999983
+angular_velocity_max = 39.999985
+gravity = Vector3(0, 0, 0)
+color_ramp = SubResource("GradientTexture1D_7e81b")
+color_initial_ramp = SubResource("GradientTexture1D_vgk0f")
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_05cnw"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_vgk0f"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_mokom"]
+gradient = SubResource("Gradient_vgk0f")
+
+[sub_resource type="Curve" id="Curve_n77cu"]
+_data = [Vector2(0, 0), 0.0, 1.9524324, 0, 0, Vector2(0.498062, 0.98800004), 0.38700008, 0.38700008, 0, 0, Vector2(0.7344961, 0.924), -0.7974548, -0.7974548, 0, 0, Vector2(1, 0), -5.1151304, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_h5yuj"]
+curve = SubResource("Curve_n77cu")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7e81b"]
+particle_flag_disable_z = true
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 0)
+emission_ring_height = 0.0
+emission_ring_radius = 72.0
+emission_ring_inner_radius = 72.0
+emission_ring_cone_angle = 90.0
+orbit_velocity_min = 9.49949e-08
+orbit_velocity_max = 0.5000001
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -200.0
+radial_accel_max = -200.0
+scale_min = 0.25
+scale_curve = SubResource("CurveTexture_h5yuj")
+color_initial_ramp = SubResource("GradientTexture1D_mokom")
+
+[sub_resource type="Gradient" id="Gradient_2t3ho"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.49803922)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_6vdm1"]
+gradient = SubResource("Gradient_2t3ho")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fagfg"]
+particle_flag_disable_z = true
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 0)
+emission_ring_height = 0.0
+emission_ring_radius = 48.0
+emission_ring_inner_radius = 32.0
+emission_ring_cone_angle = 90.0
+gravity = Vector3(0, 0, 0)
+tangential_accel_min = -20.000002
+tangential_accel_max = 19.999998
+scale_min = 0.25
+scale_max = 0.5
+scale_curve = SubResource("CurveTexture_h5yuj")
+color_initial_ramp = SubResource("GradientTexture1D_6vdm1")
+
+[sub_resource type="Gradient" id="Gradient_7e81b"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_fagfg"]
+gradient = SubResource("Gradient_7e81b")
+
+[sub_resource type="Gradient" id="Gradient_fagfg"]
+colors = PackedColorArray(1, 1, 1, 1, 0.019607844, 0.007843138, 0.08627451, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_qswj6"]
+gradient = SubResource("Gradient_fagfg")
+
+[sub_resource type="Curve" id="Curve_6vdm1"]
+_data = [Vector2(0, 0), 0.0, 1.9524324, 0, 0, Vector2(0.498062, 0.98800004), 0.38700008, 0.38700008, 0, 0, Vector2(0.7344961, 0.924), -0.7974548, -0.7974548, 0, 0, Vector2(1, 0), -5.1151304, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_yfcor"]
+curve = SubResource("Curve_6vdm1")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7mrqc"]
+particle_flag_disable_z = true
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 0)
+emission_ring_height = 0.0
+emission_ring_radius = 72.0
+emission_ring_inner_radius = 72.0
+emission_ring_cone_angle = 90.0
+angle_min = 1.0728835e-05
+angle_max = 360.00003
+angular_velocity_min = -20.000015
+angular_velocity_max = 39.999985
+orbit_velocity_min = 9.49949e-08
+orbit_velocity_max = 9.49949e-08
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -300.0
+radial_accel_max = -300.0
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_yfcor")
+color_ramp = SubResource("GradientTexture1D_qswj6")
+color_initial_ramp = SubResource("GradientTexture1D_fagfg")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n77cu"]
+radius = 64.49806
+
+[sub_resource type="Animation" id="Animation_vgk0f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_n77cu"]
+resource_name = "dormant"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:size:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_7e81b"]
+resource_name = "flashbang"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [0.0, -640.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:size:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [0.0, 1280.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_change_scene"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fagfg"]
+_data = {
+&"RESET": SubResource("Animation_vgk0f"),
+&"dormant": SubResource("Animation_n77cu"),
+&"flashbang": SubResource("Animation_7e81b")
+}
+
+[node name="dream_portal" type="Node2D" unique_id=593711812]
+z_index = -2
+script = ExtResource("1_vgk0f")
+
+[node name="Spinner2D" type="Node2D" parent="." unique_id=1865738362]
+rotation = 2.8414133
+script = ExtResource("1_0ym82")
+rotationSpeed = 2.0
+metadata/_custom_type_script = "uid://dkwdhe2jfm7si"
+
+[node name="Sprite2D4" type="Sprite2D" parent="Spinner2D" unique_id=1548672267]
+texture = ExtResource("2_sdvyw")
+hframes = 3
+frame = 1
+
+[node name="Sprite2D5" type="Sprite2D" parent="Spinner2D" unique_id=1816745814]
+rotation = 0.5235988
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("2_sdvyw")
+hframes = 3
+frame = 1
+
+[node name="Sprite2D6" type="Sprite2D" parent="Spinner2D" unique_id=1407406008]
+rotation = 1.0471976
+scale = Vector2(0.9999999, 0.9999999)
+texture = ExtResource("2_sdvyw")
+hframes = 3
+frame = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="Spinner2D" unique_id=1147468535]
+texture = ExtResource("2_sdvyw")
+hframes = 3
+
+[node name="Sprite2D2" type="Sprite2D" parent="Spinner2D" unique_id=153588448]
+rotation = 0.5235988
+texture = ExtResource("2_sdvyw")
+hframes = 3
+
+[node name="Sprite2D3" type="Sprite2D" parent="Spinner2D" unique_id=1333027001]
+rotation = 1.0471976
+texture = ExtResource("2_sdvyw")
+hframes = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=217003661]
+clip_children = 1
+texture = ExtResource("2_sdvyw")
+hframes = 3
+frame = 2
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Sprite2D" unique_id=2138389575]
+material = SubResource("CanvasItemMaterial_2t3ho")
+amount = 256
+texture = ExtResource("3_sdvyw")
+lifetime = 5.0
+preprocess = 5.0
+visibility_rect = Rect2(-2048, -2048, 4096, 4096)
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_0ym82")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1144891723]
+material = SubResource("CanvasItemMaterial_05cnw")
+amount = 10
+texture = ExtResource("4_2t3ho")
+lifetime = 0.75
+process_material = SubResource("ParticleProcessMaterial_7e81b")
+
+[node name="GPUParticles2D2" type="GPUParticles2D" parent="." unique_id=1292631175]
+material = SubResource("CanvasItemMaterial_05cnw")
+amount = 64
+texture = ExtResource("4_2t3ho")
+lifetime = 0.75
+process_material = SubResource("ParticleProcessMaterial_fagfg")
+
+[node name="GPUParticles2D3" type="GPUParticles2D" parent="." unique_id=358380556]
+amount = 10
+texture = ExtResource("5_7mrqc")
+lifetime = 0.75
+process_material = SubResource("ParticleProcessMaterial_7mrqc")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=575616329]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1051115091]
+shape = SubResource("CircleShape2D_n77cu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=810566154]
+z_index = 1000
+offset_top = -360.0
+offset_bottom = 360.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2082690718]
+libraries/ = SubResource("AnimationLibrary_fagfg")
+autoplay = &"dormant"
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

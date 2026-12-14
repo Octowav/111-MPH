@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://jnq1eese1su1"]
+
+[ext_resource type="Script" uid="uid://cjdi42snvdxav" path="res://assets/source/ui/timer.gd" id="1_tua2u"]
+[ext_resource type="FontFile" uid="uid://0u711f8bf3h7" path="res://assets/DS-DIGIB.TTF" id="1_usryi"]
+
+[sub_resource type="Animation" id="Animation_usryi"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_tua2u"]
+resource_name = "tick"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.19999999),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0.9, 1.1), Vector2(1, 1)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"tick"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2hmgp"]
+_data = {
+&"RESET": SubResource("Animation_usryi"),
+&"tick": SubResource("Animation_tua2u")
+}
+
+[node name="timer" type="Control" unique_id=1430094199]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_tua2u")
+
+[node name="Label" type="Label" parent="." unique_id=958098179]
+layout_mode = 0
+offset_left = -112.0
+offset_top = -32.0
+offset_right = 112.0
+offset_bottom = 32.0
+theme_override_colors/font_outline_color = Color(0.019607844, 0.007843138, 0.08627451, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("1_usryi")
+theme_override_font_sizes/font_size = 48
+text = "1:11"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=409125174]
+libraries/ = SubResource("AnimationLibrary_2hmgp")
+autoplay = &"tick"

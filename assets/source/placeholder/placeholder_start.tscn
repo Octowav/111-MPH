@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://cpl8oyptlfhh5"]
+
+[ext_resource type="Script" uid="uid://qbn5kajwl5xe" path="res://assets/source/placeholder/placeholder_start.gd" id="1_6sjbx"]
+[ext_resource type="Texture2D" uid="uid://iywv6w4dt1sy" path="res://assets/textures/ui/colors.png" id="2_2vm1c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dupet"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjma6"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kqpx4"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6sjbx"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vm1c"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nijky"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81esp"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a34mu"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3rxns"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hw4j"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wo21v"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxdin"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jl8ax"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(80, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7j0k8"]
+atlas = ExtResource("2_2vm1c")
+region = Rect2(96, 16, 16, 16)
+
+[node name="placeholder_start" type="Control" unique_id=1671419999]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6sjbx")
+
+[node name="Label" type="Label" parent="." unique_id=1243617209]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 80.0
+offset_right = 264.0
+offset_bottom = 101.0
+scale = Vector2(1, 3)
+text = "what is youre favroite color (click it)"
+
+[node name="Button" type="Button" parent="." unique_id=776351822]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 148.0
+offset_right = 84.0
+offset_bottom = 188.0
+text = "reed"
+icon = SubResource("AtlasTexture_dupet")
+
+[node name="Button2" type="Button" parent="." unique_id=1382606999]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 156.0
+offset_right = 199.0
+offset_bottom = 196.0
+text = "organanage"
+icon = SubResource("AtlasTexture_bjma6")
+
+[node name="Button3" type="Button" parent="." unique_id=1985049493]
+layout_mode = 0
+offset_left = 215.0
+offset_top = 147.0
+offset_right = 262.0
+offset_bottom = 187.0
+text = "piss"
+icon = SubResource("AtlasTexture_kqpx4")
+
+[node name="Button4" type="Button" parent="." unique_id=1388939808]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 135.0
+offset_right = 356.0
+offset_bottom = 175.0
+text = "so green"
+icon = SubResource("AtlasTexture_6sjbx")
+
+[node name="Button5" type="Button" parent="." unique_id=1994415365]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 118.0
+offset_right = 420.0
+offset_bottom = 158.0
+text = "bleen"
+icon = SubResource("AtlasTexture_2vm1c")
+
+[node name="Button6" type="Button" parent="." unique_id=859843267]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 129.0
+offset_right = 493.0
+offset_bottom = 169.0
+text = "bleen 2 (the sequel)"
+icon = SubResource("AtlasTexture_nijky")
+
+[node name="Button7" type="Button" parent="." unique_id=99037554]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 212.0
+offset_right = 173.0
+offset_bottom = 252.0
+text = "plue by tuticrates"
+icon = SubResource("AtlasTexture_81esp")
+
+[node name="Button8" type="Button" parent="." unique_id=1074583253]
+layout_mode = 0
+offset_left = 198.0
+offset_top = 203.0
+offset_right = 329.0
+offset_bottom = 243.0
+text = "that one i forgot about"
+icon = SubResource("AtlasTexture_a34mu")
+
+[node name="Button9" type="Button" parent="." unique_id=1856828107]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 179.0
+offset_right = 439.0
+offset_bottom = 219.0
+text = "violence"
+icon = SubResource("AtlasTexture_3rxns")
+
+[node name="Button10" type="Button" parent="." unique_id=1283662190]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 185.0
+offset_right = 524.0
+offset_bottom = 225.0
+text = "ourple"
+icon = SubResource("AtlasTexture_4hw4j")
+
+[node name="Button11" type="Button" parent="." unique_id=843092530]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 196.0
+offset_right = 587.0
+offset_bottom = 236.0
+text = "GIRL"
+icon = SubResource("AtlasTexture_wo21v")
+
+[node name="Button12" type="Button" parent="." unique_id=74674680]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 263.0
+offset_right = 217.0
+offset_bottom = 303.0
+text = "\"IT'S NOT A PHASE\""
+icon = SubResource("AtlasTexture_yxdin")
+
+[node name="Button13" type="Button" parent="." unique_id=842208127]
+layout_mode = 0
+offset_left = 285.0
+offset_top = 259.0
+offset_right = 379.0
+offset_bottom = 299.0
+text = "legal colours"
+icon = SubResource("AtlasTexture_jl8ax")
+
+[node name="Button14" type="Button" parent="." unique_id=972623257]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 241.0
+offset_right = 498.0
+offset_bottom = 281.0
+text = "light mode"
+icon = SubResource("AtlasTexture_7j0k8")
+
+[connection signal="pressed" from="Button" to="." method="_go" binds= [0]]
+[connection signal="pressed" from="Button2" to="." method="_go" binds= [1]]
+[connection signal="pressed" from="Button3" to="." method="_go" binds= [2]]
+[connection signal="pressed" from="Button4" to="." method="_go" binds= [3]]
+[connection signal="pressed" from="Button5" to="." method="_go" binds= [4]]
+[connection signal="pressed" from="Button6" to="." method="_go" binds= [5]]
+[connection signal="pressed" from="Button7" to="." method="_go" binds= [6]]
+[connection signal="pressed" from="Button8" to="." method="_go" binds= [7]]
+[connection signal="pressed" from="Button9" to="." method="_go" binds= [8]]
+[connection signal="pressed" from="Button10" to="." method="_go" binds= [9]]
+[connection signal="pressed" from="Button11" to="." method="_go" binds= [10]]
+[connection signal="pressed" from="Button12" to="." method="_go" binds= [11]]
+[connection signal="pressed" from="Button13" to="." method="_go" binds= [12]]
+[connection signal="pressed" from="Button14" to="." method="_go" binds= [13]]

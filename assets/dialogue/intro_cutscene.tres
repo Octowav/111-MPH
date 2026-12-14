@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DialogueTree" format=3 uid="uid://bq2aryuker5ay"]
+
+[ext_resource type="Script" uid="uid://815kwua2nybt" path="res://assets/classes/game_specific/dialogue/dialogue_line.gd" id="1_unkvu"]
+[ext_resource type="Script" uid="uid://rnm3oqcumu0a" path="res://assets/classes/game_specific/dialogue/dialogue_tree.gd" id="2_yaxm8"]
+
+[resource]
+script = ExtResource("2_yaxm8")
+actor_names = Array[String](["player"])
+metadata/_custom_type_script = "uid://rnm3oqcumu0a"

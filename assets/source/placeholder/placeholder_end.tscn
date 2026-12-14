@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bgyv8amri28tu"]
+
+[ext_resource type="Script" uid="uid://yldgac1f3aqr" path="res://assets/source/placeholder/placeholder_end.gd" id="1_37iff"]
+
+[node name="placeholder_end" type="Control" unique_id=668455342]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_37iff")
+
+[node name="Label" type="Label" parent="." unique_id=2129574972]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 26.0
+offset_right = 246.0
+offset_bottom = 47.0
+scale = Vector2(9, 2)
+text = "congrition"
+
+[node name="Label2" type="Label" parent="." unique_id=101836816]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 95.0
+offset_right = 253.0
+offset_bottom = 116.0
+scale = Vector2(1, 2)
+text = "you got to work -2 minutes and -36 seconds early"

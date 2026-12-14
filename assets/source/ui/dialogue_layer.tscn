@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cl4npddlew7pe"]
+
+[ext_resource type="Texture2D" uid="uid://bkn2xojc34xrl" path="res://assets/textures/ui/speech_bubble.png" id="1_ah4v6"]
+[ext_resource type="Script" uid="uid://cw3i0knl1jsj0" path="res://assets/classes/game_specific/dialogue/dialogue_bubble.gd" id="2_f24uo"]
+
+[node name="dialogue_layer" type="CanvasLayer" unique_id=947871448]
+
+[node name="bubble" type="NinePatchRect" parent="." unique_id=294137150]
+offset_left = 8.0
+offset_top = 256.0
+offset_right = 632.0
+offset_bottom = 352.0
+texture = ExtResource("1_ah4v6")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+script = ExtResource("2_f24uo")
+text = "Hi guys I'm"
+
+[node name="MarginContainer" type="MarginContainer" parent="bubble" unique_id=368991212]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 624.0
+offset_bottom = 96.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="options" type="HBoxContainer" parent="bubble/MarginContainer" unique_id=1434518731]
+layout_mode = 2
+alignment = 2
+
+[node name="Button" type="Button" parent="bubble/MarginContainer/options" unique_id=1776786065]
+layout_mode = 2
+text = " Yes "
+
+[node name="Button2" type="Button" parent="bubble/MarginContainer/options" unique_id=1535537212]
+layout_mode = 2
+text = " No "
+
+[node name="Button3" type="Button" parent="bubble/MarginContainer/options" unique_id=1459175188]
+layout_mode = 2
+text = " Maybe bruh idk "

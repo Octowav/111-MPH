@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://8vq3j0cbilrl"]
+
+[ext_resource type="Texture2D" uid="uid://bjhbt2ula0ya" path="res://assets/textures/cutscenes/in_car/background.png" id="1_cgv1b"]
+[ext_resource type="PackedScene" uid="uid://c8kdc0ubyjv5s" path="res://assets/source/cutscenes/player_in_car.tscn" id="2_mn8x5"]
+
+[node name="in_car" type="Node2D" unique_id=107699831]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1034236154]
+texture = ExtResource("1_cgv1b")
+offset = Vector2(320, 179)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1418551463]
+position = Vector2(240, 0)
+
+[node name="player_in_car" parent="Node2D" unique_id=1157964477 instance=ExtResource("2_mn8x5")]
+position = Vector2(0, 301)

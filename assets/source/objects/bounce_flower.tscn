@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://ctpfv2wuukkm3"]
+
+[ext_resource type="Script" uid="uid://x2vlg8b6jj8m" path="res://assets/source/objects/bounce_flower.gd" id="1_313ka"]
+[ext_resource type="Script" uid="uid://dkwdhe2jfm7si" path="res://assets/classes/utility/spinner_2d.gd" id="2_uwf2b"]
+[ext_resource type="Texture2D" uid="uid://cx5uc6ro5s6c8" path="res://assets/textures/objects/bounce_flower/flower.png" id="3_p0dxj"]
+[ext_resource type="Texture2D" uid="uid://b3oj3p0mi72t0" path="res://assets/textures/objects/bounce_flower/grass.png" id="4_p0dxj"]
+
+[sub_resource type="Curve" id="Curve_5dnwa"]
+_data = [Vector2(0, 1), 0.0, -0.039897744, 0, 0, Vector2(1, 0), -1.0, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_p0dxj"]
+_data = [Vector2(0, 1), 0.0, -3.461186, 0, 0, Vector2(0.25, 0.5), 0.0, 0.0, 0, 0, Vector2(1, 1), 1.7644331, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p0dxj"]
+radius = 21.023796
+
+[sub_resource type="Animation" id="Animation_p0dxj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("petals:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("base:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_5dnwa"]
+resource_name = "bounce"
+length = 0.23333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("petals:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.13333334, 0.23333333),
+"transitions": PackedFloat32Array(1, 0.5, 2, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.95, 0.95), Vector2(1.25, 1.25), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("base:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(0.5, 2, 1),
+"update": 0,
+"values": [Vector2(0.9, 0.9), Vector2(1.5, 1.5), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_e34ep"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("petals:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("base:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q8lk2"]
+_data = {
+&"RESET": SubResource("Animation_p0dxj"),
+&"bounce": SubResource("Animation_5dnwa"),
+&"idle": SubResource("Animation_e34ep")
+}
+
+[node name="bounce_flower" type="Area2D" unique_id=270333344]
+z_index = -1
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_313ka")
+bounce_velocity = Vector2(500, -200)
+line_points = PackedVector2Array(0, 0, 7, 35, 8, 55, -2, 80, -4, 100, 1, 128)
+grass_angle = -0.00018530717958942
+
+[node name="guide" type="Line2D" parent="." unique_id=324644807]
+z_index = -2
+points = PackedVector2Array(0, 0, 8.333333, -3.3333333, 16.666666, -6.4722223, 25, -9.416666, 33.333332, -12.166666, 41.666664, -14.722221, 49.999996, -17.083332, 58.33333, -19.249998, 66.666664, -21.22222, 75, -22.999996, 83.333336, -24.583328, 91.66667, -25.972218, 100.00001, -27.166662, 108.33334, -28.166662, 116.66668, -28.972218, 125.000015, -29.583328, 133.33334, -29.999994, 141.66667, -30.222216, 150, -30.249992, 158.33333, -30.083324, 166.66666, -29.722214, 174.99998, -29.166658, 183.33331, -28.416658, 191.66664, -27.472214, 199.99997, -26.333324, 208.3333, -24.99999, 216.66663, -23.472212, 224.99995, -21.749989, 233.33328, -19.833323, 241.66661, -17.722212, 249.99994, -15.4166565, 258.33328, -12.9166565, 266.66663, -10.222212, 274.99997, -7.3333225, 283.3333, -4.2499886, 291.66666, -0.97221017, 300, 2.5000126, 308.33334, 6.1666803, 316.6667, 10.027792, 325.00003, 14.083348, 333.33337, 18.33335, 341.66672, 22.777794, 350.00006, 27.416683, 358.3334, 32.250015, 366.66675, 37.277794, 375.0001, 42.500015, 383.33344, 47.916683, 391.66678, 53.527794, 400.00012, 59.33335, 408.33347, 65.33335, 416.6668, 71.527794, 425.00015, 77.91668, 433.3335, 84.500015, 441.66684, 91.277794, 450.00018, 98.250015, 458.33353, 105.41668, 466.66687, 112.77779, 475.0002, 120.33334, 483.33356, 128.08334, 491.6669, 136.02779)
+width_curve = SubResource("Curve_5dnwa")
+default_color = Color(1, 1, 1, 0.49803922)
+
+[node name="stem_outline" type="Line2D" parent="." unique_id=504596946]
+z_index = -1
+points = PackedVector2Array(-0.9158136, -0.40160358, 7.072037, 35.997402, 7.222697, 54.370872, -1.0893536, 80.413185, -3.122796, 99.51988, 1, 128)
+width = 8.0
+width_curve = SubResource("Curve_p0dxj")
+default_color = Color(0.019607844, 0.007843138, 0.08627451, 1)
+begin_cap_mode = 1
+end_cap_mode = 1
+
+[node name="stem" type="Line2D" parent="." unique_id=1169838988]
+z_index = -1
+points = PackedVector2Array(-0.9158136, -0.40160358, 7.072037, 35.997402, 7.222697, 54.370872, -1.0893536, 80.413185, -3.122796, 99.51988, 1, 128)
+width = 2.0
+default_color = Color(0.011764706, 0.31764707, 0.6509804, 1)
+begin_cap_mode = 1
+end_cap_mode = 1
+
+[node name="leaves" type="Node2D" parent="." unique_id=677754109]
+z_index = -1
+
+[node name="petals" type="Node2D" parent="." unique_id=100273980]
+rotation = 6.1179676
+script = ExtResource("2_uwf2b")
+rotationSpeed = 0.5
+metadata/_custom_type_script = "uid://dkwdhe2jfm7si"
+
+[node name="Sprite2D" type="Sprite2D" parent="petals" unique_id=2009784619]
+texture = ExtResource("3_p0dxj")
+hframes = 3
+frame = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="petals" unique_id=1881020740]
+rotation = 0.5235988
+texture = ExtResource("3_p0dxj")
+hframes = 3
+frame = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="petals" unique_id=1128775695]
+rotation = 1.0471976
+texture = ExtResource("3_p0dxj")
+hframes = 3
+frame = 2
+
+[node name="base" type="Sprite2D" parent="." unique_id=634972714]
+texture = ExtResource("3_p0dxj")
+hframes = 3
+
+[node name="arrow" type="Sprite2D" parent="base" unique_id=409056551]
+rotation = -0.38050637
+texture = ExtResource("3_p0dxj")
+hframes = 3
+frame = 1
+
+[node name="grass" type="Sprite2D" parent="." unique_id=1648897952]
+z_index = 1
+position = Vector2(1, 128)
+rotation = -0.00018530717
+texture = ExtResource("4_p0dxj")
+offset = Vector2(0, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1537046699]
+shape = SubResource("CircleShape2D_p0dxj")
+
+[node name="anim" type="AnimationPlayer" parent="." unique_id=1270336351]
+libraries/ = SubResource("AnimationLibrary_q8lk2")
+autoplay = &"idle"
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
